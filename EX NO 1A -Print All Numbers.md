@@ -1,5 +1,5 @@
 # EX 1A Print All Numbers 
-# DATE: 14.10.26
+# DATE: 17.10.26
 ## AIM:
 To Write a Java program that takes an integer input N from the user and prints all the numbers from 1 to N, separated by spaces, on a single line..
 
